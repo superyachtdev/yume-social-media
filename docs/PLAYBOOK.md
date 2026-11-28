@@ -1,6 +1,6 @@
 # Yume carousel playbook (@yumebynyara)
 
-Automated Instagram carousels for Yume by Nyara (nyarastays.co/locations/yume.html). Two posts a day: **09:00 and 20:00 Europe/Madrid time** (the user wants Europe time). No music. Instagram only for now (TikTok not connected in Zernio).
+Automated Instagram carousels for Yume by Nyara (nyarastays.co/locations/yume.html). One post a day: **09:00 Europe/Madrid time** (the user wants Europe time; changed from twice a day on 2026-11-28). No music. Instagram only for now (TikTok not connected in Zernio).
 
 ## Brand facts (only use these about Yume)
 - Yume by Nyara: three standalone clifftop villas above Bingin, Uluwatu, Bali, each with its own gate and private pool. From USD 135/night, 3-night minimum.
@@ -37,5 +37,5 @@ Use `commons:File:<exact name>` once you have checked the file exists and shows 
 - 2026-11-28 09:00 Madrid: 5 Bali beaches most people walk right past (Suluban, Gunung Payung, Green Bowl, Nyang Nyang, Impossibles)
 - 2026-11-28 20:00 Madrid: 5 Balinese dishes to eat before you leave (sate lilit, bebek betutu, lawar, babi guling, Jimbaran seafood)
 - 2026-11-29 09:00 Madrid: 5 Bali temples built by the sea (Sakenan, Goa Lawah, Rambut Siwi, Tanah Lot, Uluwatu)
-- 2026-11-29 20:00 Madrid: 5 Balinese words to learn before you land (Om Swastiastu, suksma, canang sari, banjar, bingin)
+- 2026-12-02 09:00 Madrid: 5 Balinese words to learn before you land (Om Swastiastu, suksma, canang sari, banjar, bingin)
 - 2026-11-30 09:00 Madrid: 5 Bali waves worth watching (Medewi, Keramas, Batu Bolong, Padang Padang, Bingin)

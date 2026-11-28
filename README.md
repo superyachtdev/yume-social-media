@@ -2,7 +2,7 @@
 
 Automated Instagram carousels for [@yumebynyara](https://www.instagram.com/yumebynyara) (Yume by Nyara, [nyarastays.co](https://nyarastays.co/locations/yume.html)).
 
-Two posts a day, **09:00 and 20:00 Europe/Madrid**. No music.
+One post a day, **09:00 Europe/Madrid** (changed from twice a day on 2026-11-28). No music.
 
 ## How it works
 
