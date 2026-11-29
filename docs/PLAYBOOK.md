@@ -39,3 +39,4 @@ Use `commons:File:<exact name>` once you have checked the file exists and shows 
 - 2026-11-29 09:00 Madrid: 5 Bali temples built by the sea (Sakenan, Goa Lawah, Rambut Siwi, Tanah Lot, Uluwatu)
 - 2026-12-02 09:00 Madrid: 5 Balinese words to learn before you land (Om Swastiastu, suksma, canang sari, banjar, bingin)
 - 2026-11-30 09:00 Madrid: 5 Bali waves worth watching (Medewi, Keramas, Batu Bolong, Padang Padang, Bingin)
+- 2026-12-01 09:00 Madrid: 5 Bali landscapes that don't look real (Jatiluwih, Batur, Kelingking, Sekumpul, the Bukit)
