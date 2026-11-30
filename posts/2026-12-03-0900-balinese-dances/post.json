@@ -7,8 +7,8 @@
  "slides": [
   {
    "kind": "hook",
-   "img": "commons:File:Dua_orang_penari_dalam_Tarian_Barong_Bali.jpg",
-   "credit_place": "Barong",
+   "img": "commons:File:Tari_Kecak_by_Anom_Harya.jpg",
+   "credit_place": "Kecak",
    "eyebrow": "Save this for your trip",
    "h1": "5 Balinese dances",
    "h1it": "to see on your trip.",
@@ -60,14 +60,15 @@
   },
   {
    "kind": "item",
-   "img": "commons:File:Tari_Kecak_by_Anom_Harya.jpg",
+   "img": "commons:File:Tari_Kecak_Uluwatu_Bali.jpg",
    "credit_place": "Kecak",
    "num": "01",
    "label": "01 · Kecak, Uluwatu",
    "h1": "Where's the",
    "h1it": "sunset show?",
    "answer": "Kecak, at Uluwatu.",
-   "body": "50 or more men chant “cak” in circles as the Ramayana plays out above the sea. It was created in the 1930s, on our side of the Bukit."
+   "body": "50 or more men chant “cak” in circles as the Ramayana plays out above the sea. It was created in the 1930s, on our side of the Bukit.",
+   "fy": 0.85
   },
   {
    "kind": "cta",
