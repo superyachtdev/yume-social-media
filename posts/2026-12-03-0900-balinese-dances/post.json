@@ -7,8 +7,8 @@
  "slides": [
   {
    "kind": "hook",
-   "img": "commons:File:Tari_Kecak_by_Anom_Harya.jpg",
-   "credit_place": "Kecak",
+   "img": "commons:File:Barong_Dance,_Batubulan_Village,_Bali_1599.jpg",
+   "credit_place": "Barong",
    "eyebrow": "Save this for your trip",
    "h1": "5 Balinese dances",
    "h1it": "to see on your trip.",
@@ -60,7 +60,7 @@
   },
   {
    "kind": "item",
-   "img": "commons:File:Hanoman_Kecak_Dance_Uluwatu.jpg",
+   "img": "commons:File:Tari_Kecak_by_Anom_Harya.jpg",
    "credit_place": "Kecak",
    "num": "01",
    "label": "01 · Kecak, Uluwatu",
