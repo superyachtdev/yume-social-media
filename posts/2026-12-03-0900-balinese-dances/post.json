@@ -5,28 +5,79 @@
  "hold": true,
  "caption": "5 Balinese dances to see on your trip. Save this for later.\n\n05 Pendet: the welcome dance, with flower petals\n04 Baris: the warrior dance\n03 Barong: the lion who stands for good\n02 Legong: Bali's most graceful dance, born at court\n01 Kecak: 50 or more voices at sunset, Uluwatu\n\nBalinese dance is so treasured that UNESCO recognised its three genres in 2015. Number 1 is on our side of the Bukit, a short drive from Yume by Nyara: three private-pool villas above Bingin. Link in bio to book your stay in Bali.\n\n#bali #balinesedance #kecak #legong #uluwatu #balitravel #balineseculture #bingin #yumebynyara",
  "slides": [
-  {"kind": "hook", "img": "search:Kecak dance Uluwatu", "credit_place": "Kecak",
-   "eyebrow": "Save this for your trip", "h1": "5 Balinese dances", "h1it": "to see on your trip.",
-   "sub": "Number 1 happens at sunset on the Uluwatu cliffs."},
-  {"kind": "item", "img": "search:Pendet dance Bali", "credit_place": "Pendet",
-   "num": "05", "label": "05 · Pendet", "h1": "How does Bali", "h1it": "say welcome?",
-   "answer": "With flowers.", "body": "Pendet dancers carry small bowls of petals and incense and scatter them over the guests. It began as an offering dance in temples."},
-  {"kind": "item", "img": "search:Baris dance Bali", "credit_place": "Baris",
-   "num": "04", "label": "04 · Baris", "h1": "Who dances", "h1it": "like a warrior?",
-   "answer": "Baris dancers.", "body": "Proud, fierce and full of heroic spirit. Its sacred form, Baris Upacara, is danced by even numbers of men."},
-  {"kind": "item", "img": "search:Barong dance Bali", "credit_place": "Barong",
-   "num": "03", "label": "03 · Barong", "h1": "Who is", "h1it": "the lion?",
-   "answer": "The Barong, king of good spirits.", "body": "A mythical lion who dances against Rangda, the demon queen. Together they tell the eternal story of good and evil."},
-  {"kind": "item", "img": "search:Legong dance Bali", "credit_place": "Legong",
-   "num": "02", "label": "02 · Legong", "h1": "The most", "h1it": "graceful dance?",
-   "answer": "Legong.", "body": "Born as royal entertainment, probably in the 19th century. Watch the fingers, the footwork and the fans."},
-  {"kind": "item", "img": "search:Kecak Uluwatu temple sunset", "credit_place": "Kecak at Uluwatu",
-   "num": "01", "label": "01 · Kecak, Uluwatu", "h1": "Where's the", "h1it": "sunset show?",
-   "answer": "Kecak, at Uluwatu.", "body": "50 or more men chant “cak” in circles as the Ramayana plays out above the sea. It was created in the 1930s, on our side of the Bukit."},
-  {"kind": "cta", "img": "https://nyarastays.co/assets/images/yume/villas/villa-satu-main.jpg",
-   "credit": "Villa Satu, Yume by Nyara, Bingin", "eyebrow": "After the show, come back to the cliffs",
-   "h1": "Come home", "h1it": "to Yume.",
+  {
+   "kind": "hook",
+   "img": "commons:File:Kecak_dancers_cliffside_Uluwatu.jpg",
+   "credit_place": "Kecak",
+   "eyebrow": "Save this for your trip",
+   "h1": "5 Balinese dances",
+   "h1it": "to see on your trip.",
+   "sub": "Number 1 happens at sunset on the Uluwatu cliffs."
+  },
+  {
+   "kind": "item",
+   "img": "search:Pendet dance Bali",
+   "credit_place": "Pendet",
+   "num": "05",
+   "label": "05 · Pendet",
+   "h1": "How does Bali",
+   "h1it": "say welcome?",
+   "answer": "With flowers.",
+   "body": "Pendet dancers carry small bowls of petals and incense and scatter them over the guests. It began as an offering dance in temples."
+  },
+  {
+   "kind": "item",
+   "img": "search:Baris dance Bali",
+   "credit_place": "Baris",
+   "num": "04",
+   "label": "04 · Baris",
+   "h1": "Who dances",
+   "h1it": "like a warrior?",
+   "answer": "Baris dancers.",
+   "body": "Proud, fierce and full of heroic spirit. Its sacred form, Baris Upacara, is danced by even numbers of men."
+  },
+  {
+   "kind": "item",
+   "img": "commons:File:Barong_dance,_Batubulan_Village,_Bali_1602.jpg",
+   "credit_place": "Barong",
+   "num": "03",
+   "label": "03 · Barong",
+   "h1": "Who is",
+   "h1it": "the lion?",
+   "answer": "The Barong, king of good spirits.",
+   "body": "A mythical lion who dances against Rangda, the demon queen. Together they tell the eternal story of good and evil."
+  },
+  {
+   "kind": "item",
+   "img": "search:Legong dance Bali",
+   "credit_place": "Legong",
+   "num": "02",
+   "label": "02 · Legong",
+   "h1": "The most",
+   "h1it": "graceful dance?",
+   "answer": "Legong.",
+   "body": "Born as royal entertainment, probably in the 19th century. Watch the fingers, the footwork and the fans."
+  },
+  {
+   "kind": "item",
+   "img": "commons:File:Hanoman_Kecak_Dance_Uluwatu_sunset.jpg",
+   "credit_place": "Kecak",
+   "num": "01",
+   "label": "01 · Kecak, Uluwatu",
+   "h1": "Where's the",
+   "h1it": "sunset show?",
+   "answer": "Kecak, at Uluwatu.",
+   "body": "50 or more men chant “cak” in circles as the Ramayana plays out above the sea. It was created in the 1930s, on our side of the Bukit."
+  },
+  {
+   "kind": "cta",
+   "img": "https://nyarastays.co/assets/images/yume/villas/villa-satu-main.jpg",
+   "credit": "Villa Satu, Yume by Nyara, Bingin",
+   "eyebrow": "After the show, come back to the cliffs",
+   "h1": "Come home",
+   "h1it": "to Yume.",
    "body": "Three private-pool villas above Bingin, each with its own gate and garden. From USD 135 a night.",
-   "button": "Link in bio to book your stay in Bali"}
+   "button": "Link in bio to book your stay in Bali"
+  }
  ]
 }
