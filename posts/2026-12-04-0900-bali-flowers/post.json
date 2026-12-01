@@ -1,0 +1,83 @@
+{
+ "scheduled_for": "2026-12-04T09:00:00",
+ "timezone": "Europe/Madrid",
+ "topic_slug": "bali-flowers",
+ "hold": true,
+ "caption": "5 Bali flowers, and what they mean. Save this for your trip.\n\n05 Lotus: the throne of the highest god (see it at Pura Taman Saraswati, Ubud)\n04 Cempaka: the scent of morning offerings\n03 Gemitir: the golden marigold, for the sun and good energy\n02 The colours: each one faces a god\n01 Jepun: the frangipani, Bali's signature flower\n\nNumber 1 blooms all over the Bukit, including the gardens at Yume by Nyara: three private-pool villas above Bingin. Link in bio to book your stay in Bali.\n\n#bali #frangipani #balineseculture #canangsari #balitravel #uluwatu #bingin #yumebynyara",
+ "slides": [
+  {
+   "kind": "hook",
+   "img": "search:frangipani flowers Bali",
+   "credit_place": "Frangipani",
+   "eyebrow": "Save this for your trip",
+   "h1": "5 Bali flowers",
+   "h1it": "and what they mean.",
+   "sub": "Number 1 grows in our garden on the Bukit."
+  },
+  {
+   "kind": "item",
+   "img": "search:Pura Taman Saraswati lotus pond Ubud",
+   "credit_place": "Pura Taman Saraswati, Ubud",
+   "num": "05",
+   "label": "05 · Lotus, Ubud",
+   "h1": "Why a",
+   "h1it": "lotus throne?",
+   "answer": "It's the seat of the highest god.",
+   "body": "Every temple's padmasana, the lotus throne, is kept for Sang Hyang Widhi Wasa. See lotus ponds in bloom at Pura Taman Saraswati in Ubud."
+  },
+  {
+   "kind": "item",
+   "img": "search:Magnolia champaca flower",
+   "credit_place": "Cempaka",
+   "num": "04",
+   "label": "04 · Cempaka",
+   "h1": "What smells",
+   "h1it": "like morning?",
+   "answer": "Cempaka.",
+   "body": "Its creamy blossoms are a favourite in canang sari. In Sibang Kaja village, cempaka trees scent the whole street at dawn."
+  },
+  {
+   "kind": "item",
+   "img": "search:marigold flower field Bali",
+   "credit_place": "Gemitir",
+   "num": "03",
+   "label": "03 · Gemitir, Kintamani",
+   "h1": "Why so much",
+   "h1it": "gold?",
+   "answer": "Gemitir, the marigold.",
+   "body": "It stands for the sun, life and good energy. Fields of it bloom in the highlands near Kintamani."
+  },
+  {
+   "kind": "item",
+   "img": "search:canang sari offering flowers Bali",
+   "credit_place": "Canang sari",
+   "num": "02",
+   "label": "02 · The colours",
+   "h1": "Why those",
+   "h1it": "colours?",
+   "answer": "Each one faces a god.",
+   "body": "Red faces south for Brahma, white east for Shiva, yellow west for Mahadeva and green north for Wisnu."
+  },
+  {
+   "kind": "item",
+   "img": "search:Plumeria frangipani tree Bali",
+   "credit_place": "Frangipani",
+   "num": "01",
+   "label": "01 · Jepun, the Bukit",
+   "h1": "Bali's",
+   "h1it": "signature flower?",
+   "answer": "Jepun, the frangipani.",
+   "body": "Tucked behind an ear, worn by dancers, laid in daily offerings. It blooms all over the Bukit, our garden at Bingin included."
+  },
+  {
+   "kind": "cta",
+   "img": "https://nyarastays.co/assets/images/yume/villas/villa-dua-main.jpg",
+   "credit": "Villa Dua, Yume by Nyara, Bingin",
+   "eyebrow": "Frangipani and bougainvillea, right outside",
+   "h1": "Come home",
+   "h1it": "to Yume.",
+   "body": "Three private-pool villas above Bingin, each with its own gate and garden. From USD 135 a night.",
+   "button": "Link in bio to book your stay in Bali"
+  }
+ ]
+}
