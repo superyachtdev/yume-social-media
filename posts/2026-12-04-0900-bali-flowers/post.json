@@ -7,7 +7,7 @@
  "slides": [
   {
    "kind": "hook",
-   "img": "search:Plumeria flowers Bali",
+   "img": "search:Plumeria alba flowers",
    "credit_place": "Frangipani",
    "eyebrow": "Save this for your trip",
    "h1": "5 Bali flowers",
@@ -16,8 +16,8 @@
   },
   {
    "kind": "item",
-   "img": "search:Pura Taman Saraswati lotus pond Ubud",
-   "credit_place": "Lotus",
+   "img": "commons:File:Lotus flower, Pura Taman Saraswati, Ubud, Bali, 20220823 0841 0253.jpg",
+   "credit_place": "Pura Taman Saraswati, Ubud",
    "num": "05",
    "label": "05 · Lotus, Ubud",
    "h1": "Why a",
@@ -38,7 +38,7 @@
   },
   {
    "kind": "item",
-   "img": "search:Tagetes erecta flowers",
+   "img": "search:Tagetes erecta Bali",
    "credit_place": "Gemitir",
    "num": "03",
    "label": "03 · Gemitir, Kintamani",
@@ -49,7 +49,7 @@
   },
   {
    "kind": "item",
-   "img": "search:canang sari offering",
+   "img": "commons:File:Tanah Lot canang sari offering.jpg",
    "credit_place": "Canang sari",
    "num": "02",
    "label": "02 · The colours",
@@ -60,7 +60,7 @@
   },
   {
    "kind": "item",
-   "img": "search:Plumeria rubra white yellow flowers",
+   "img": "search:frangipani Bali",
    "credit_place": "Frangipani",
    "num": "01",
    "label": "01 · Jepun, the Bukit",
