@@ -41,3 +41,4 @@ Use `commons:File:<exact name>` once you have checked the file exists and shows 
 - 2026-11-30 09:00 Madrid: 5 Bali waves worth watching (Medewi, Keramas, Batu Bolong, Padang Padang, Bingin)
 - 2026-12-01 09:00 Madrid: 5 Bali landscapes that don't look real (Jatiluwih, Batur, Kelingking, Sekumpul, the Bukit)
 - 2026-12-03 09:00 Madrid: 5 Balinese dances to see on your trip (Pendet, Baris, Barong, Legong, Kecak at Uluwatu)
+- 2026-12-04 09:00 Madrid: 5 Bali flowers and what they mean (lotus, cempaka, gemitir, offering colours, jepun/frangipani on the Bukit)
