@@ -1,0 +1,83 @@
+{
+ "scheduled_for": "2026-12-05T09:00:00",
+ "timezone": "Europe/Madrid",
+ "topic_slug": "bali-wildlife",
+ "hold": true,
+ "caption": "5 Bali animals you can actually meet. Save this for your trip.\n\n05 Jalak Bali: a bird found nowhere else on Earth (West Bali National Park)\n04 Spinner dolphins: sunrise boats from Lovina\n03 Manta rays: year-round at Manta Point, Nusa Penida\n02 Baby turtles: hatchling releases at Kuta, May to October\n01 Macaques: the residents of Uluwatu's sacred forest\n\nNumber 1 lives a short drive from Yume by Nyara: three private-pool villas above Bingin. Link in bio to book your stay in Bali.\n\n#bali #baliwildlife #nusapenida #mantarays #lovina #uluwatu #bingin #balitravel #yumebynyara",
+ "slides": [
+  {
+   "kind": "hook",
+   "img": "search:Manta ray Nusa Penida",
+   "credit_place": "Nusa Penida",
+   "eyebrow": "Save this for your trip",
+   "h1": "5 Bali animals",
+   "h1it": "you can actually meet.",
+   "sub": "Number 1 lives just down the road from us."
+  },
+  {
+   "kind": "item",
+   "img": "search:Leucopsar rothschildi",
+   "credit_place": "Jalak Bali",
+   "num": "05",
+   "label": "05 · Jalak Bali, West Bali",
+   "h1": "Bali's own",
+   "h1it": "bird?",
+   "answer": "The jalak Bali, or Bali starling.",
+   "body": "Snow-white, black-tipped wings, a bright blue mask. It lives wild nowhere else on Earth, in West Bali National Park and on Nusa Penida."
+  },
+  {
+   "kind": "item",
+   "img": "search:Lovina dolphins Bali",
+   "credit_place": "Lovina",
+   "num": "04",
+   "label": "04 · Spinner dolphins, Lovina",
+   "h1": "Worth the",
+   "h1it": "early alarm?",
+   "answer": "Every time.",
+   "body": "Before sunrise, little outrigger boats head out from Lovina on the north coast. Spinner dolphins visit the bay all year round."
+  },
+  {
+   "kind": "item",
+   "img": "search:Manta Point Nusa Penida",
+   "credit_place": "Nusa Penida",
+   "num": "03",
+   "label": "03 · Manta rays, Nusa Penida",
+   "h1": "Swim with",
+   "h1it": "mantas?",
+   "answer": "Yes, at Manta Point.",
+   "body": "Off Nusa Penida's south coast, manta rays glide over the reef all year. Many people see them simply snorkelling from the surface."
+  },
+  {
+   "kind": "item",
+   "img": "search:Lepidochelys olivacea hatchling",
+   "credit_place": "Olive ridley hatchling",
+   "num": "02",
+   "label": "02 · Baby turtles, Kuta",
+   "h1": "Release a",
+   "h1it": "baby turtle?",
+   "answer": "From May to October, yes.",
+   "body": "Volunteers at Kuta Beach raise olive ridley hatchlings from eggs, then invite visitors to help carry them to the sea."
+  },
+  {
+   "kind": "item",
+   "img": "search:Macaca fascicularis Uluwatu",
+   "credit_place": "Uluwatu",
+   "num": "01",
+   "label": "01 · Macaques, Uluwatu",
+   "h1": "Who lives",
+   "h1it": "by the temple?",
+   "answer": "A troop of long-tailed macaques.",
+   "body": "Pecatu village protects a sacred forest around Uluwatu temple, and they call it home. Stay for the sunset Kecak on the cliff."
+  },
+  {
+   "kind": "cta",
+   "img": "https://nyarastays.co/assets/images/yume/villas/villa-satu-main.jpg",
+   "credit": "Villa Satu, Yume by Nyara, Bingin",
+   "eyebrow": "Wild days, quiet nights",
+   "h1": "Come home",
+   "h1it": "to Yume.",
+   "body": "Three private-pool villas above Bingin, each with its own gate and garden. From USD 135 a night.",
+   "button": "Link in bio to book your stay in Bali"
+  }
+ ]
+}
